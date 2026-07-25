@@ -1,0 +1,348 @@
+<!DOCTYPE HTML>
+<HTML lang="en">
+    <head>
+   <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WEBSITES </title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    /* ================= MOBILE RESPONSIVE ================= */
+
+@media screen and (max-width:768px){
+
+    body{
+        overflow-x:hidden;
+    }
+
+    /* Header */
+    .header{
+        height:auto;
+        padding:15px;
+        flex-direction:column;
+        text-align:center;
+        margin-top:0;
+    }
+
+    .h1{
+        font-size:30px;
+        margin:10px 0;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    nav a{
+        margin:0;
+        font-size:15px;
+    }
+
+    /* Heading */
+    h1{
+        font-size:32px;
+        margin:20px 10px;
+    }
+
+    /* Marquee */
+    marquee{
+        font-size:18px;
+        padding:8px 0;
+    }
+
+    /* Product Section */
+    .products{
+        width:95%;
+        margin:30px auto;
+        gap:25px;
+    }
+
+    .card{
+        width:100%;
+        max-width:350px;
+    }
+
+    .card img{
+        width:100%;
+        height:auto;
+    }
+
+    .card h3{
+        font-size:18px;
+        padding:0 10px;
+    }
+
+    .btn{
+        width:100%;
+        max-width:220px;
+        font-size:16px;
+        padding:12px 0;
+    }
+
+    hr{
+        width:90%;
+        margin:auto;
+    }
+
+    h3{
+        padding:0 15px;
+    }
+
+}
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Georgia, serif;
+    background:#fff;
+    background-color: #cce1da;
+     font-family:'Poppins', sans-serif;
+    
+}
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:140px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#a9cdc7;
+    border:4px solid #81b1a9;
+    padding: 30px;
+    z-index:1000;
+    margin-top: 3%;
+}
+
+nav a{
+    color:#DEECE9;
+    text-decoration:none;
+    margin-left:20px;
+}
+.h1{
+    font-family: "Lucida Handwriting", "Lucida Italic", cursive;
+    font-size: 40px;
+    margin-left: 40px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+h1{
+   
+    font-size: 40px;
+    margin-left: 40px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+h1,h2,h3{
+    font-family:'Playfair Display', serif;
+}
+    
+marquee{
+    width:100%;
+    overflow:hidden;
+    background-color: #3e746b;
+    white-space:nowrap;
+    padding:10px 0;
+    margin-top: 5px;
+}
+
+marquee-content{
+    display:inline-flex;
+    animation:scroll 15s linear infinite;
+}
+
+marquee-content span{
+    font-size:28px;
+    margin-right:80px;
+    font-weight:bold;
+}
+
+@keyframes scroll{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}
+.products{
+    width:90%;
+    margin:60px auto;
+    display:flex;
+    justify-content:center;
+    gap:45px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    text-align:center;
+    transition:.35s;
+}
+
+.card img{
+    object-fit:cover;
+    display:block;
+    width:100%;
+    aspect-ratio:3/4;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+        border-radius: 12px;
+}
+
+.card h3{
+    margin:18px 0;
+    font-size:22px;
+    font-weight:400;
+    color:#222;
+    line-height:1.4;
+}
+
+.btn{
+    display:inline-block;
+    width:220px;
+    padding:14px 0;
+    border:1px solid #000;
+    border-radius:10px;
+    text-decoration:none;
+    color:#000;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#000;
+    color:#fff;
+    transition: .4s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    transition: .4s ease;
+}
+
+.card:hover img{
+    opacity:.95;
+    transition: .4s ease;
+}
+
+section{
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+</style>
+</head>
+<body>
+   <marquee scrollamount="8" loop="-1">
+WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION • WOMEN SECTION •
+</marquee>
+<section>
+    <h1 align="center">WOMEN'S Clothing</h1>
+    <hr style="color: #000; border: #000 solid 1px;">
+</section>
+ <section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51fE8fbaySL._AC_SX679_.jpg" alt="Product">
+        <h3>Women's Boho Preppy Pleated A-Line Flowy Swing </h3>
+        <a href="https://a.co/d/08K6eeue" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71movAuJJIL._AC_SL1500_.jpg" alt="Product">
+        <h3>EFJONE Skirts for Women Trendy Summer</h3>
+        <a href="https://a.co/d/00iE0Z5A" class="btn">Shop now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51axlXqsPPL._AC_SX679_.jpg" alt="Product">
+        <h3>Rainday casual Dress for Women with Pockets</h3>
+        <a href="https://a.co/d/03xLkYjm" class="btn">Shop now</a>
+    </div>
+</section>
+<section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71DdajbccvL._AC_SX679_.jpg" alt="Product">
+        <h3>WGUST Slip Dress for Women Summer Long Dress </h3>
+        <a href="https://amzn.eu/d/01zVsSOX" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/81mldEhDVJL._AC_SX679_.jpg" alt="Product">
+        <h3> Vintage Swing Cocktail Party Dress with Pockets</h3>
+        <a href="https://a.co/d/0aOXeLVb" class="btn">Shop now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51J-zojuxVL._AC_SX569_.jpg" alt="Product">
+        <h3>PUKAVT Women's 1950 Boatneck Cap Sleeve</h3>
+        <a href="https://a.co/d/0eCtopDp" class="btn">Shop now</a>
+    </div>
+</section>
+<section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61pLmsEvSrL._AC_SX569_.jpg" alt="Product">
+        <h3>Simple Flavor Women's Vintage Dress</h3>
+        <a href="https://a.co/d/037Dwjyu" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61DWQsCbtWL._AC_SX569_.jpg" alt="Product">
+        <h3> Wedtrend Women's Vintage Tea Dress</h3>
+        <a href="https://a.co/d/02u5xzvO" class="btn">Shop now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61i9ERlXKJL._AC_SY741_.jpg" alt="Product">
+        <h3>50s Style Dresses for Women Sleeve Tie Neck </h3>
+        <a href="https://a.co/d/0eYNldlc" class="btn">Shop now</a>
+    </div>
+</section>
+<section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71ptkDFWHFL._AC_SY741_.jpg" alt="Product">
+        <h3>PRETTYGARDEN Women Blouses Spring Dressy Cap </h3>
+        <a href="https://a.co/d/0gRiPHF0" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/617rPTirnBL._AC_SY741_.jpg" alt="Product">
+        <h3> EVALESS Business Casual Tops for Women</h3>
+        <a href="https://a.co/d/0fd4CzEu" class="btn">Shop now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51VqsJIZwRL._AC_SY741_.jpg" alt="Product">
+        <h3>NIMIN High Waisted Work Pants for Women </h3>
+        <a href="https://a.co/d/049SjdPj" class="btn">Shop now</a>
+    </div>
+</section>
+    <section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61MVZevWKQL._AC_SY741_.jpg" alt="Product">
+        <h3> WIHOLL Two Piece Sets for Women</h3>
+        <a href="https://a.co/d/06hLoIe5" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71WNkO6BSKL._AC_SY741_.jpg" alt="Product">
+        <h3>Cotton Printed Co-ord Set Of Kurta And Palazzo </h3>
+        <a href="https://a.co/d/0bzTRRJQ" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71MxBrtyHrL._AC_SX569_.jpg" alt="Product">
+        <h3>  Two Piece Look Sweatshirt Casual </h3>
+        <a href="https://a.co/d/0gCerL7R" class="btn">Shop now</a>
+    </div>
+</section>
+    <h3 align="center" style="margin-bottom: 10px;">YOU HAVE REACHED THE END</h3>
+
+<hr style="color: #000; border: #000 solid 1px;">
+<section class="products">
+    <div class="card">
+<a href="index.html"><button class="btn" align="center" >Return</button></a>
+</div></section>
+ </body>

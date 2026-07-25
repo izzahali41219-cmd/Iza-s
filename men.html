@@ -1,0 +1,321 @@
+<!DOCTYPE HTML>
+<HTML lang="en">
+    <head>
+   <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WEBSITES </title>
+<style>
+    /* ================= MOBILE RESPONSIVE ================= */
+
+@media screen and (max-width:768px){
+
+    body{
+        overflow-x:hidden;
+    }
+
+    /* Header */
+    .header{
+        height:auto;
+        padding:15px;
+        flex-direction:column;
+        text-align:center;
+        margin-top:0;
+    }
+
+    .h1{
+        font-size:30px;
+        margin:10px 0;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    nav a{
+        margin:0;
+        font-size:15px;
+    }
+
+    /* Heading */
+    h1{
+        font-size:32px;
+        margin:20px 10px;
+    }
+
+    /* Marquee */
+    marquee{
+        font-size:18px;
+        padding:8px 0;
+    }
+
+    /* Product Section */
+    .products{
+        width:95%;
+        margin:30px auto;
+        gap:25px;
+    }
+
+    .card{
+        width:100%;
+        max-width:350px;
+    }
+
+    .card img{
+        width:100%;
+        height:auto;
+    }
+
+    .card h3{
+        font-size:18px;
+        padding:0 10px;
+    }
+
+    .btn{
+        width:100%;
+        max-width:220px;
+        font-size:16px;
+        padding:12px 0;
+    }
+
+    hr{
+        width:90%;
+        margin:auto;
+    }
+
+    h3{
+        padding:0 15px;
+    }
+
+}
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Georgia, serif;
+    background:#fff;
+    background-color: #cce1da;
+}
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:140px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#a9cdc7;
+    border:4px solid #81b1a9;
+    padding: 30px;
+    z-index:1000;
+    margin-top: 3%;
+}
+
+nav a{
+    color:#DEECE9;
+    text-decoration:none;
+    margin-left:20px;
+}
+.h1{
+    font-family: "Lucida Handwriting", "Lucida Italic", cursive;
+    font-size: 40px;
+    margin-left: 40px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+h1{
+   
+    font-size: 40px;
+    margin-left: 40px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+    
+marquee{
+    width:100%;
+    overflow:hidden;
+    background-color: #3e746b;
+    white-space:nowrap;
+    padding:10px 0;
+    margin-top: 5px;
+}
+
+marquee-content{
+    display:inline-flex;
+    animation:scroll 15s linear infinite;
+}
+
+marquee-content span{
+    font-size:28px;
+    margin-right:80px;
+    font-weight:bold;
+}
+
+@keyframes scroll{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}
+.products{
+    width:90%;
+    margin:60px auto;
+    display:flex;
+    justify-content:center;
+    gap:45px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    text-align:center;
+    transition:.35s;
+}
+
+.card img{
+    object-fit:cover;
+    display:block;
+    width:100%;
+    aspect-ratio:3/4;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+        border-radius: 12px;
+}
+
+.card h3{
+    margin:18px 0;
+    font-size:22px;
+    font-weight:400;
+    color:#222;
+    line-height:1.4;
+}
+
+.btn{
+    display:inline-block;
+    width:220px;
+    padding:14px 0;
+    border:1px solid #000;
+    border-radius:10px;
+    text-decoration:none;
+    color:#000;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#000;
+    color:#fff;
+    transition: .4s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    transition: .4s ease;
+}
+
+.card:hover img{
+    opacity:.95;
+    transition: .4s ease;
+}
+
+section{
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+</style>
+</head>
+<body>
+   <marquee scrollamount="8" loop="-1">
+MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION • MEN SECTION •
+</marquee>
+<section>
+    <h1 align="center">MEN'S Clothing</h1>
+    <hr style="color: #000; border: #000 solid 1px;">
+</section>
+ <section class="products">
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51klTBQK6YL._AC_SX679_.jpg" alt="Product">
+        <h3>Business Suit Three-Piece Professional Formal Suit</h3>
+        <a href="https://a.co/d/06ukHqSZ" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61H1HxfTAUL._SY879_.jpg" alt="Product">
+        <h3>DEELMO Men’s Stylish Cotton Blend Casual Shirt </h3>
+        <a href="https://amzn.in/d/04mH7cdv" class="btn">Shop now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61hmjIQ3tqL._SY879_.jpg" alt="Product">
+        <h3>Leriya Fashion Men's Formal Button Down Shirt</h3>
+        <a href="https://amzn.in/d/07fXtefp" class="btn">Shop now</a>
+    </div>
+</section>
+<section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71J00NWFP1L._AC_SX569_.jpg" alt="Product">
+        <h3>J.VER Men's Dress Shirts Stretch Stain Shield </h3>
+        <a href="https://a.co/d/02ayfef5" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/41d-GpDu6hL.__AC_SR200,225___.jpg" alt="Product">
+        <h3> Leriya Fashion Men's Formal Button Down Shirt</h3>
+        <a href="https://amzn.in/d/0daBIqU6" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/618CLWzJGrL._AC_SX679_.jpg" alt="Product">
+        <h3> Short Sleeve Shirts Summer Cargo Shirt Man</h3>
+        <a href="https://a.co/d/0cBOHs6m" class="btn">Shop now</a>
+    </div>
+</section>
+<section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51KrREfjBjL.jpg" alt="Product">
+        <h3>GRECIILOOKS Men's Formal Button Down Shirt </h3>
+        <a href="https://amzn.in/d/0htmeHs4" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51m96+dQxDL._SX679_.jpg" alt="Product">
+        <h3> Oversized T Shirts for Men - Baggy Fit</h3>
+        <a href="https://amzn.in/d/08Y2ewXc" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61AuDia-2aL._SY879_.jpg" alt="Product">
+        <h3> Leriya Fashion Men’s Black Long Sleeve Polo T Shir</h3>
+        <a href="https://amzn.in/d/0gHcbYD8" class="btn">Shop now</a>
+    </div>
+</section>
+<section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61DWilcxm4L._SY879_.jpg" alt="Product">
+        <h3> FTX Men Pants<br>for men</h3>
+        <a href="https://amzn.in/d/09hCm3lz" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71SWxE7+arL._SY879_.jpg" alt="Product">
+        <h3>Textured Long Sleeve Polycotton| </h3>
+        <a href="https://amzn.in/d/04745OgU" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51Ih77UtcGL._SX679_.jpg" alt="Product">
+        <h3> Urbano Fashion Men's Loose Baggy Fit</h3>
+        <a href="https://amzn.in/d/0fkaB5In" class="btn">Shop now</a>
+    </div>
+</section>
+    <h3 align="center" style="margin-bottom: 10px;">YOU HAVE REACHED THE END</h3>
+
+<hr style="color: #000; border: #000 solid 1px;">
+<section class="products">
+    <div class="card">
+<a href="index.html"><button class="btn" align="center" >Return</button></a>
+</div></section>
+ </body>
