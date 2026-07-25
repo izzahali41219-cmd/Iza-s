@@ -1,0 +1,610 @@
+<!DOCTYPE HTML>
+<HTML lang="en">
+    <head>
+   <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WEBSITES </title>
+<style>
+ /* ================= MOBILE RESPONSIVE ================= */
+
+@media screen and (max-width:768px){
+
+    body{
+        overflow-x:hidden;
+    }
+
+    /* Heading */
+    h1{
+        font-size:30px;
+        margin:20px 10px;
+        text-align:center;
+    }
+
+    /* Marquee */
+    marquee{
+        font-size:18px;
+        padding:8px 0;
+    }
+
+    /* Product Cards */
+    .products{
+        width:95%;
+        margin:30px auto;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:25px;
+        box-shadow:0 10px 30px rgba(0,0,0,.08);
+    }
+
+    .card{
+        width:100%;
+        max-width:350px;
+        box-shadow:0 10px 30px rgba(0,0,0,.08);
+    }
+
+    .card img{
+        width:100%;
+        height:auto;
+        aspect-ratio:3/4;
+        object-fit:cover;
+    }
+
+    .card h3{
+        font-size:18px;
+        padding:0 10px;
+    }
+
+    .btn{
+        width:100%;
+        max-width:220px;
+        font-size:16px;
+        padding:12px 0;
+    }
+
+    /* Contact Section */
+    .contact{
+        padding:60px 20px;
+    }
+
+    .contact-container{
+        flex-direction:column;
+        align-items:center;
+        gap:40px;
+    }
+
+    .contact-left,
+    .contact-right{
+        width:100%;
+        min-width:100%;
+        text-align:center;
+    }
+
+    .contact-left h2{
+        font-size:34px;
+    }
+
+    .description{
+        max-width:100%;
+        font-size:16px;
+    }
+
+    /* Contact Info */
+    .info{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:25px;
+    }
+
+    .info-box{
+        width:100%;
+    }
+
+    .info-box strong{
+        font-size:22px;
+    }
+
+    .info-box p{
+        font-size:17px;
+        margin-top:8px;
+    }
+
+    /* Social Links */
+    .socials{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:25px;
+        margin-top:30px;
+    }
+
+    .socials a{
+        margin:0;
+        font-size:17px;
+    }
+
+    /* Form */
+    input,
+    textarea{
+        font-size:16px;
+    }
+
+    button{
+        width:100%;
+        max-width:250px;
+        margin:auto;
+    }
+
+    hr{
+        width:90%;
+        margin:auto;
+    }
+}
+   
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Georgia, serif;
+    background:#fff;
+    background-color: #cce1da;
+}
+
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:120px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#a9cdc7;
+    border:4px solid #81b1a9;
+    padding: 30px;
+    z-index:1000;
+}
+
+nav a{
+    color:#DEECE9;
+    text-decoration:none;
+    margin-left:30px;
+}
+.h1{
+    font-family: "Lucida Handwriting", "Lucida Italic", cursive;
+    font-size: 40px;
+    margin-left: 40px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+ .img{
+    background-image: url('https://wallpapersok.com/images/hd/mint-green-sea-xumgze3bf7rf9dck.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100%;
+    color:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:100px 8%;
+box-sizing: border-box;
+}
+ .img h1{
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-top: 80px;
+ }
+ .img p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    align-items: center;
+    margin-left: 25%;
+    margin-right: 25%;
+ }
+ .img button{
+   display:inline-block;
+    background:#a9cdc7;
+    color:#fff;
+    padding:12px 24px;
+    border-radius:30px;
+    text-decoration:none;
+    border: black solid 2px;
+}
+.img button:hover{
+    background:#81b1a9;
+      transform: translateY(-2px);
+    transition:0.3s;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    margin-top: 20px;
+}
+ 
+ p{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 23px;
+    max-width:800px;
+    margin:auto;
+    margin-top: 30px;
+    text-align:center;
+ }
+ .image{
+     background-image: url('https://png.pngtree.com/background/20210716/original/pngtree-light-blue-cute-striped-baby-blue-background-picture-image_1348681.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 20vh;
+    width: 70%;
+margin-left: 15%;
+margin-right: 30%;
+margin-top: 5%;
+    color:black;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:100px 8%;
+box-sizing: border-box;
+border: #01192d double 8px;
+ }
+ button{
+  display:inline-block;
+    background:#d9ecc5;
+    color:#121212;
+    padding:12px 24px;
+    border-radius: 10px;
+    text-decoration:none;
+    border: black solid 2px;
+    margin-right: 20px;
+ }
+ button:hover{
+      transform: translateY(-2px);
+transition: .4s ease;
+     background:#768a5f;
+ }
+.products{
+    width:90%;
+    margin:60px auto;
+    display:flex;
+    justify-content:center;
+    gap:45px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    text-align:center;
+    transition:.35s;
+    
+}
+
+.card img{
+    width:100%;
+    height:430px;
+    object-fit:cover;
+    display:block;
+     box-shadow:0 10px 30px rgba(0,0,0,.08);
+        border-radius: 12px;
+    }
+
+
+.card h3{
+    margin:18px 0;
+    font-size:22px;
+    font-weight:400;
+    color:#222;
+    line-height:1.4;
+}
+
+.btn{
+    display:inline-block;
+    width:220px;
+    padding:14px 0;
+    border:1px solid #000;
+    border-radius:10px;
+    text-decoration:none;
+    color:#000;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#000;
+    color:#fff;
+    transition: .4s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    transition: .4s ease;
+}
+
+.card:hover img{
+    opacity:.95;
+    transition: .4s ease;
+}
+hr{
+    width: 70%;
+    border: #079f86 solid 2px;
+    align-items: center;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+.contact{
+    padding:50px 10%;
+    background:#e7f1dc;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.contact-left{
+    width:100%;
+    text-align:center;
+}
+
+.small-title{
+    letter-spacing:5px;
+    font-size:14px;
+    color:#353535;
+    margin-bottom:5px;
+}
+
+.contact-left h2{
+    font-size:52px;
+    font-family:"Cormorant Garamond", serif;
+    font-weight:500;
+    margin-bottom:5px;
+    color:#111;
+}
+
+.description{
+    font-size:18px;
+    color:#343333;
+    line-height:1.8;
+    margin-bottom:5px;
+    max-width:500px;
+}
+.info{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    text-align:center;
+    margin-left:80px;
+    
+}
+
+.info-box{
+    width:200px;
+}
+
+.info-box strong{
+    display:block;
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+.info-box p{
+    margin:0;
+    font-size:18px;
+}
+.socials{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    margin:35px auto 0;
+}
+
+.socials a{
+    margin:0;
+    text-decoration:none;
+    color:#222;
+}
+
+.socials a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:1px;
+    background:#222;
+    transition:.3s;
+}
+
+.socials a:hover::after{
+    width:80%;
+    transition: .4s ease;
+}
+
+.contact-right{
+    flex:1;
+    min-width:320px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,
+textarea{
+    border:none;
+    border-bottom:1px solid #393939;
+    background:transparent;
+    padding:18px 0;
+    margin-bottom:10px;
+    font-size:17px;
+    outline:none;
+}
+
+button{
+    width:220px;
+    padding:16px;
+    border:1px solid #111;
+    background:transparent;
+    cursor:pointer;
+    font-size:16px;
+    letter-spacing:2px;
+    transition:.35s;
+}
+
+button:hover{
+    background:#111;
+    color:#fff;
+    transition: .4s ease;
+}
+section{
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+</style>
+    </head>
+    <body>
+        <section class="header"><h1 class="h1">IZA'S</h1>
+           <h3><nav><a href="index.html">Home</a>
+                <a href="#about">About us</a>
+                <a href="#new">New arrival</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="#contact">Contact</a></nav></h3>
+
+
+            </section>
+            <section class="img"><h1><b><i>Fashion That Lasts Beyond Seasons.</i></b></h1>
+                <p>Discover fashion that blends timeless elegance with modern design.Every piece is thoughtfully crafted to help you express your unique style with confidence.</p>
+                <a href="#explore"><button>Explore Collections</button></a>
+            </section>
+    <section id="about" class="image">
+        <h1 align="center">ABOUT US</h1>
+        <p>At <i><b>IZA'S</b></i>, we believe fashion is more than clothing—it's a way to express confidence, personality, and individuality. Our collections are thoughtfully designed to blend modern trends with timeless elegance, creating pieces that fit effortlessly into your everyday life.
+
+We focus on quality craftsmanship, comfortable fabrics, and attention to detail to ensure every item looks and feels exceptional. Whether you're dressing for a casual day out or a special occasion, our styles are created to help you look your best with confidence.
+
+Our goal is to make fashion simple, stylish, and accessible while delivering pieces you'll love season after season. Thank you for choosing <i><b>IZA'S</b></i>—where style meets quality, and every outfit tells a story.
+</p></section>
+<section id="new"><h1 align="center"style="margin-top: 35px;" id="explore"><i>NEW ARRIVAL</i></h1>
+    <p><a href="#women"><button>WOMEN</button></a><a href="#men"><button>MEN</button></a></p>
+    </section><seaction id="women">
+        <h2 align="center" style="margin-top: 5%;">New in Women</h2>
+    </seaction>
+        <section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51fE8fbaySL._AC_SX679_.jpg" alt="Product">
+        <h3>Women's Boho Preppy Pleated A-Line Flowy Swing </h3>
+        <a href="https://a.co/d/08K6eeue" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71movAuJJIL._AC_SL1500_.jpg" alt="Product">
+        <h3>EFJONE Skirts for Women Trendy Summer</h3>
+        <a href="https://a.co/d/00iE0Z5A" class="btn">Shop now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51axlXqsPPL._AC_SX679_.jpg" alt="Product">
+        <h3>Rainday casual Dress for Women with Pockets</h3>
+        <a href="https://a.co/d/03xLkYjm" class="btn">Shop now</a>
+    </div>
+<a href="women.html"><button align="center">Aeiw All</button></a>
+</section>
+    <seaction id="men">
+        <h2 align="center" style="margin-top: 5%;">New in Men</h2>
+    </seaction>
+  <section class="products">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51klTBQK6YL._AC_SX679_.jpg" alt="Product">
+        <h3>Business Suit Three-Piece Professional Formal Suit</h3>
+        <a href="https://a.co/d/06ukHqSZ" class="btn">Shop now</a>
+    </div>
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61H1HxfTAUL._SY879_.jpg" alt="Product">
+        <h3>DEELMO Men’s Stylish Cotton Blend Casual Shirt </h3>
+        <a href="https://amzn.in/d/04mH7cdv" class="btn">Shop now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61hmjIQ3tqL._SY879_.jpg" alt="Product">
+        <h3>Leriya Fashion Men's Formal Button Down Shirt</h3>
+        <a href="https://amzn.in/d/07fXtefp" class="btn">Shop now</a>
+    </div>
+    <a href="men.html"><button>Veiw All</button></a>
+    </section>
+        <section class="contact" id="contact">
+
+    <div class="contact-container">
+
+        <div class="contact-left">
+            <p class="small-title"><h1>CONTACT</h1></p>
+
+            <h2>Let's Start a Conversation</h2>
+
+            <p class="description">
+                Whether you have a question about our collections, need styling advice,
+                or simply want to say hello, we'd love to hear from you.
+            </p>
+
+        </div>
+
+        <div class="contact-right">
+
+             <form action="mailto:izzahail41219@gmail.com">
+
+    <input type="text" name="Name" placeholder="Your Name" required>
+
+    <input type="email" name="Email" placeholder="Your Email" required>
+
+    <textarea name="Message" placeholder="Your Message" required></textarea>
+
+    <input type="hidden" name="_subject" value="New Website Inquiry">
+
+    <input type="hidden" name="_template" value="table">
+
+    <button type="submit">SEND MESSAGE</button>
+
+</form>
+
+        </div>
+        
+            <div class="info">
+
+    <div class="info-box">
+        <strong>Call</strong>
+        <p>+92 300 1234567</p>
+    </div>
+
+    <div class="info-box">
+        <strong>Email</strong>
+        <p>hello@yourbrand.com</p>
+    </div>
+
+    <div class="info-box">
+        <strong>Location</strong>
+        <p>Faisalabad, Pakistan</p>
+    </div>
+
+</div>
+<div class="socials">
+                <a href="https://www.instagram.com/web_designer82010/#" align="center">Instagram</a>
+                <a href="mailto:izzahail41219@gmail.com" align="center">Email Me</a>
+            </div>
+
+    </div>
+
+</section>
+    </section>
+    </body>
